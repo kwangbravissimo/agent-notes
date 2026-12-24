@@ -1,3 +1,4 @@
+# GitHub Pages auto-deploy workflow for Quartz 5
 name: Deploy Quartz site to GitHub Pages
 
 on:
